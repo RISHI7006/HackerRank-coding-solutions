@@ -53,7 +53,7 @@ The second line contains an integer, $k$, the length of each substring.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T17:53:08.219Z  
+**Submitted:** 2026-12-26T17:56:09.725Z  
 
 ```py
 def merge_the_tools(string, k):
